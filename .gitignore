@@ -3,3 +3,6 @@ cookies.txt
 submission.txt
 .env"cookies.txt" 
 "submission.txt" 
+"node_modules/" 
+"cookies.txt" 
+".DS_Store" 
