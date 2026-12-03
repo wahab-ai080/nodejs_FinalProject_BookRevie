@@ -1,4 +1,5 @@
 node_modules/
 cookies.txt
 submission.txt
-.env
+.env"cookies.txt" 
+"submission.txt" 
